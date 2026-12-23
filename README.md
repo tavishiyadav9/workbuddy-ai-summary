@@ -4,6 +4,8 @@ A product plan for an AI assistant that helps remote teams spend less time on me
 
 WorkBuddy AI is a concept, not a released product. Teamly, the company behind it in this plan, is fictional.
 
+![Prototype screen: the assistant writes a live transcript during a team video call](meeting-assistant.png)
+
 ## The problem
 
 Remote teams lose time to long meetings, routine tasks and information spread over many tools. Large companies can already buy AI assistants. Smaller ones often find them too expensive.
@@ -23,6 +25,8 @@ I tested a low-fidelity prototype of the main screens.
 | Changing the assistant's tone and teaching it team terms | Time needed to learn another tool |
 
 Task automation got a mixed response: people liked the idea but found it confusing. Complex automation is left for a later version.
+
+![Prototype screen: a search page that answers a question from the team's meetings and documents](knowledge-search.png)
 
 ## The first version
 
